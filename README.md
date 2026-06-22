@@ -1,24 +1,33 @@
 <div align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Tamanash Music Logo" width="150" />
+  <img src="icon.png" alt="Sonara Music Logo" width="150" />
 
-  # Tamanash Music
+  # Sonara Music
 
-  **An original, feature-rich music player created by Tamanash-009.**
+  **A modern, premium music streaming application created by Tamanash-009.**
 </div>
 
-## ✨ Features
-- 🎵 **Original Design**: Seamlessly play your favorite tracks with a sleek, custom UI.
-- 🌍 **AI Translation**: Intelligent lyrics translation.
-- 📦 **Standalone Player**: The perfect FOSS music companion.
+## 📖 Description
+
+**Sonara Music** is a feature-rich, high-performance music player designed to give you the best audio experience. Built with a sleek, modern, and highly customizable user interface, Sonara Music allows you to stream your favorite tracks, manage your local library, and discover new artists effortlessly.
+
+### ✨ Key Features
+
+- 🎵 **Premium Audio Quality**: High-fidelity playback for the best listening experience.
+- 🎨 **Original Design**: A beautifully crafted, seamless UI tailored for music lovers.
+- 🌍 **AI Lyrics Translation**: Sing along with intelligent, real-time lyrics and translations.
+- 📦 **Offline Support**: Download and cache your favorite tracks to listen without an internet connection.
+- 🎧 **Standalone Player**: Free, open-source, and privacy-respecting standalone music companion.
 
 ## 📥 Download
 
-[**Download Latest APK Here**](Sonara-Music.apk)
+Ready to listen? You can download the fully built Android app right here:
+
+[**Download Sonara Music APK**](Sonara-Music.apk)
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please contact Tamanash-009.
+Contributions are welcome! Please feel free to open issues or pull requests.
 
 ## 📄 License
 
-Created and maintained by Tamanash-009.
+Created, branded, and maintained by **Tamanash-009**.
