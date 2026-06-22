@@ -13,7 +13,7 @@
 
   *Created and maintained by **Tamanash-009**.*
 
-  [**📥 Download Latest APK**](Sonara-Music.apk) | [**🐞 Report Bug**](#) | [**✨ Request Feature**](#)
+  [**📥 Download Latest APK**](https://github.com/Tamanash-009/Sonara-Music/releases/download/v1.0.0/Sonara-Music.apk) | [**🐞 Report Bug**](#) | [**✨ Request Feature**](#)
 
 </div>
 
@@ -54,7 +54,7 @@ Whether you're streaming lossless audio, translating your favorite foreign track
 
 ## 📥 Installation
 
-1. Download the latest **[Sonara-Music.apk](Sonara-Music.apk)** file directly from this repository.
+1. Download the latest **[Sonara-Music.apk](https://github.com/Tamanash-009/Sonara-Music/releases/download/v1.0.0/Sonara-Music.apk)** file directly from this repository.
 2. Transfer the file to your Android device (or open this page on your phone).
 3. Tap the APK to install it. *(If prompted, allow "Install from Unknown Sources" in your device settings).*
 4. Open **Sonara Music** and immerse yourself in the sound!
